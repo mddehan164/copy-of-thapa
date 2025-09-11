@@ -1,7 +1,11 @@
-import React from 'react'
+import Link from "next/link";
+import React from "react";
 
 export default function page() {
   return (
-    <div>Movies</div>
-  )
+    <>
+      <h1>Movie Page</h1>
+      <Link href={"/movies/sdd"}>Go to</Link>
+    </>
+  );
 }
